@@ -9,13 +9,13 @@ date: 2021-07-24T22:46:32.154Z
 
 UPCOMING SHOWS
 
-[The Owl, Bryan, TX](https://www.theowlbcs.com/) – Wednesday, November 18, 2026, 7:00-10:00
-
-[Cobble & Spoke, Houston, TX](https://cobbleandspoke.com/)[](https://lonepint.com/) – Friday, November 20, 2026, 6:00-8:00
-
 [Home Sweet Farm, Brenham, TX](https://www.homesweetfarmbrenham.com/happenings) – Sunday, January 3, 2027, 2:30-5:30
 
 PAST SHOWS:
+
+[The Owl, Bryan, TX](https://www.theowlbcs.com/) – Wednesday, November 18, 2026, 7:00-10:00
+
+[Cobble & Spoke, Houston, TX](https://cobbleandspoke.com/)[](https://lonepint.com/) – Friday, November 20, 2026, 6:00-8:00
 
 [The Kimbell Cultural Arts Center, Bryan, TX](https://www.thekimbell.com/) – Thursday, October 15, 2026, 5:30-7:30
 
