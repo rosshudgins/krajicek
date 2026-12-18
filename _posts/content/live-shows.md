@@ -11,6 +11,8 @@ UPCOMING SHOWS
 
 [Home Sweet Farm, Brenham, TX](https://www.homesweetfarmbrenham.com/happenings) – Sunday, January 3, 2027, 2:30-5:30
 
+[Hamer's Speakeasy Navasota, TX](https://hamersspeakeasy.com/)[](https://www.homesweetfarmbrenham.com/happenings) – Friday, January 8, 2027, 8:30-11:00
+
 PAST SHOWS:
 
 [The Owl, Bryan, TX](https://www.theowlbcs.com/) – Wednesday, November 18, 2026, 7:00-10:00
